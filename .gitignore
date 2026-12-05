@@ -1,0 +1,7 @@
+checkpoints/*
+!checkpoints/epoch_014.pt
+!checkpoints/epoch_059.pt
+
+.DS_Store
+
+datasets/*
