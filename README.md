@@ -13,8 +13,10 @@ There will be 3 datasets investigated:
 
 The null hypothesis is that spurious features and exploitation of them by the model are NOT identifiable through mechanistic
 interpretability methods like linear probes and Sparse Autoencoders (SAEs).
+
 The alternative hypothesis is that spurious feature presence and exploitation of it by the model ARE identifiable through mech 
 interp methods. 
 
 Status: WIP 
+
 Last update: 05.12.26
