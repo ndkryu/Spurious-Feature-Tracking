@@ -20,6 +20,10 @@ interpretability methods like linear probes and Sparse Autoencoders (SAEs).
 The alternative hypothesis is that spurious feature presence and exploitation of it by the model ARE identifiable through mech 
 interp methods. 
 
+### Update: 
+
+The original plan was to train a per-checkpoint SAE on the model activations at different checkpoints and compare learned dictionaries across checkpoints and models. Since the core question is how features change across training/correlation regimes, a crosscoder trained jointly across checkpoints (following [Bayazit et. al, 2026](https://arxiv.org/pdf/2509.05291)) is a more direct fit: it gives a shared feature basis, so feature merging/splitting can be read off directly rather than inferred by matching separate SAE dictionaries. 
+
 Status: WIP 
 
 Last update: 05.12.26
