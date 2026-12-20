@@ -26,4 +26,4 @@ The original plan was to train a per-checkpoint SAE on the model activations at 
 
 Status: WIP 
 
-Last update: 05.12.26
+Last update: 20.12.26
