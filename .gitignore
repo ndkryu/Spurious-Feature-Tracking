@@ -4,4 +4,8 @@ checkpoints/*
 
 .DS_Store
 
+__MACOSX
+
 datasets/*
+__pycache__
+.vscode
